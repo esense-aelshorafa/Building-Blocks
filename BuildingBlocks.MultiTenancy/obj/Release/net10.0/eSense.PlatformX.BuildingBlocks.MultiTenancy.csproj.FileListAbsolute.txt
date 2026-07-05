@@ -1,0 +1,15 @@
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.MultiTenancy/bin/Release/net10.0/eSense.PlatformX.BuildingBlocks.MultiTenancy.deps.json
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.MultiTenancy/bin/Release/net10.0/eSense.PlatformX.BuildingBlocks.MultiTenancy.dll
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.MultiTenancy/bin/Release/net10.0/eSense.PlatformX.BuildingBlocks.MultiTenancy.pdb
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.MultiTenancy/bin/Release/net10.0/eSense.PlatformX.BuildingBlocks.Common.dll
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.MultiTenancy/bin/Release/net10.0/eSense.PlatformX.BuildingBlocks.Common.pdb
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.MultiTenancy/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.MultiTenancy.csproj.AssemblyReference.cache
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.MultiTenancy/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.MultiTenancy.GeneratedMSBuildEditorConfig.editorconfig
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.MultiTenancy/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.MultiTenancy.AssemblyInfoInputs.cache
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.MultiTenancy/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.MultiTenancy.AssemblyInfo.cs
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.MultiTenancy/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.MultiTenancy.csproj.CoreCompileInputs.cache
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.MultiTenancy/obj/Release/net10.0/eSense.P.65FC33C9.Up2Date
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.MultiTenancy/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.MultiTenancy.dll
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.MultiTenancy/obj/Release/net10.0/refint/eSense.PlatformX.BuildingBlocks.MultiTenancy.dll
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.MultiTenancy/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.MultiTenancy.pdb
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.MultiTenancy/obj/Release/net10.0/ref/eSense.PlatformX.BuildingBlocks.MultiTenancy.dll

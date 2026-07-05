@@ -1,0 +1,11 @@
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Common/bin/Release/net10.0/eSense.PlatformX.BuildingBlocks.Common.deps.json
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Common/bin/Release/net10.0/eSense.PlatformX.BuildingBlocks.Common.dll
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Common/bin/Release/net10.0/eSense.PlatformX.BuildingBlocks.Common.pdb
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Common/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.Common.GeneratedMSBuildEditorConfig.editorconfig
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Common/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.Common.AssemblyInfoInputs.cache
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Common/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.Common.AssemblyInfo.cs
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Common/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.Common.csproj.CoreCompileInputs.cache
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Common/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.Common.dll
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Common/obj/Release/net10.0/refint/eSense.PlatformX.BuildingBlocks.Common.dll
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Common/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.Common.pdb
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Common/obj/Release/net10.0/ref/eSense.PlatformX.BuildingBlocks.Common.dll

@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "pg+Q99sdPnc=",
+  "success": true,
+  "projectFilePath": "/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.MultiTenancy/eSense.PlatformX.BuildingBlocks.MultiTenancy.csproj",
+  "expectedPackageFiles": [
+    "/Users/abdelrahmanelshorafa/.nuget/packages/microsoft.aspnetcore.http.abstractions/2.3.9/microsoft.aspnetcore.http.abstractions.2.3.9.nupkg.sha512",
+    "/Users/abdelrahmanelshorafa/.nuget/packages/microsoft.aspnetcore.http.features/2.3.0/microsoft.aspnetcore.http.features.2.3.0.nupkg.sha512",
+    "/Users/abdelrahmanelshorafa/.nuget/packages/microsoft.extensions.dependencyinjection/10.0.7/microsoft.extensions.dependencyinjection.10.0.7.nupkg.sha512",
+    "/Users/abdelrahmanelshorafa/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.7/microsoft.extensions.dependencyinjection.abstractions.10.0.7.nupkg.sha512",
+    "/Users/abdelrahmanelshorafa/.nuget/packages/microsoft.extensions.logging/10.0.7/microsoft.extensions.logging.10.0.7.nupkg.sha512",
+    "/Users/abdelrahmanelshorafa/.nuget/packages/microsoft.extensions.logging.abstractions/10.0.7/microsoft.extensions.logging.abstractions.10.0.7.nupkg.sha512",
+    "/Users/abdelrahmanelshorafa/.nuget/packages/microsoft.extensions.options/10.0.7/microsoft.extensions.options.10.0.7.nupkg.sha512",
+    "/Users/abdelrahmanelshorafa/.nuget/packages/microsoft.extensions.primitives/10.0.7/microsoft.extensions.primitives.10.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}

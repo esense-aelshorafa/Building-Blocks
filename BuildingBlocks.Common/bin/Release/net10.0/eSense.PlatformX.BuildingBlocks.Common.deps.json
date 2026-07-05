@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "eSense.PlatformX.BuildingBlocks.Common/1.0.0": {
+        "runtime": {
+          "eSense.PlatformX.BuildingBlocks.Common.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "eSense.PlatformX.BuildingBlocks.Common/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

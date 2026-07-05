@@ -1,0 +1,15 @@
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Observability/bin/Release/net10.0/eSense.PlatformX.BuildingBlocks.Observability.deps.json
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Observability/bin/Release/net10.0/eSense.PlatformX.BuildingBlocks.Observability.dll
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Observability/bin/Release/net10.0/eSense.PlatformX.BuildingBlocks.Observability.pdb
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Observability/bin/Release/net10.0/eSense.PlatformX.BuildingBlocks.Common.dll
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Observability/bin/Release/net10.0/eSense.PlatformX.BuildingBlocks.Common.pdb
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Observability/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.Observability.csproj.AssemblyReference.cache
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Observability/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.Observability.GeneratedMSBuildEditorConfig.editorconfig
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Observability/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.Observability.AssemblyInfoInputs.cache
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Observability/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.Observability.AssemblyInfo.cs
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Observability/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.Observability.csproj.CoreCompileInputs.cache
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Observability/obj/Release/net10.0/eSense.P.70A0CAF4.Up2Date
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Observability/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.Observability.dll
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Observability/obj/Release/net10.0/refint/eSense.PlatformX.BuildingBlocks.Observability.dll
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Observability/obj/Release/net10.0/eSense.PlatformX.BuildingBlocks.Observability.pdb
+/Users/abdelrahmanelshorafa/Documents/work/PlatformX/src/BuildingBlocks/BuildingBlocks.Observability/obj/Release/net10.0/ref/eSense.PlatformX.BuildingBlocks.Observability.dll
